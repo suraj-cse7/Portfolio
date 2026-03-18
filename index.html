@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suraj Kumar Yadav — CSE Student & Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAV ──────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">SK<span class="dot">/</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="https://drive.google.com/file/d/1lUr1osV1xaJfe3NHWKCSYMfVtrEsBmEV/view?usp=sharing"
+             target="_blank" class="nav-cta">Resume ↗</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────── -->6
+  <section id="hero">
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="blink-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-name reveal-up delay-1">Suraj<br /><span class="accent-text">Kumar Yadav</span></h1>
+      <p class="hero-title reveal-up delay-2">Computer Science Engineering Student<br /><span class="muted">Software &amp; Data Enthusiast</span></p>
+      <p class="hero-intro reveal-up delay-3">
+        I am a Computer Science Engineering student passionate about software development, data analysis, and building practical technology solutions.
+      </p>
+      <div class="hero-actions reveal-up delay-4">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-stat-bar reveal-up delay-5">
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">Projects</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">Certifications</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">LPU</span><span class="stat-label">University</span></div>
+      </div>
+    </div>
+    <div class="hero-code-block reveal-right">
+      <div class="code-window">
+        <div class="code-titlebar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-filename">Suraj.profile.js</span>
+        </div>
+        <pre class="code-body"><code><span class="c-keyword">const</span> <span class="c-var">Suraj</span> = {
+  <span class="c-key">role</span>: <span class="c-str">"CSE Student"</span>,
+  <span class="c-key">university</span>: <span class="c-str">"LPU"</span>,
+  <span class="c-key">languages</span>: [
+    <span class="c-str">"Python"</span>, <span class="c-str">"Java"</span>,
+    <span class="c-str">"C++"</span>, <span class="c-str">"JavaScript"</span>
+  ],
+  <span class="c-key">focus</span>: [
+    <span class="c-str">"Software Dev"</span>,
+    <span class="c-str">"Data Analytics"</span>
+  ],
+  <span class="c-key">status</span>: <span class="c-str">"Open to work"</span>
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────────── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label reveal-up">01 — About Me</div>
+      <div class="about-grid">
+        <div class="about-text reveal-up delay-1">
+          <h2 class="section-heading">Turning Ideas Into<br /><span class="accent-text">Working Solutions</span></h2>
+          <p>I'm a B.Tech Computer Science Engineering student at Lovely Professional University, Punjab. My journey in tech is driven by a deep curiosity for understanding how systems work and how data can tell compelling stories.</p>
+          <p>I'm especially interested in the intersection of software development and data analytics — whether that means building structured C++ applications, creating insightful Power BI dashboards, or performing exploratory data analysis on real-world datasets.</p>
+          <p>When I'm not coding, I'm working on sharpening my problem-solving skills, exploring new technologies, and contributing to collaborative projects that have real-world impact.</p>
+        </div>
+        <div class="about-card reveal-right delay-2">
+          <div class="about-info-card">
+            <div class="info-row">
+              <span class="info-label">University</span>
+              <span class="info-value">Lovely Professional University</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Degree</span>
+              <span class="info-value">B.Tech CSE</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Location</span>
+              <span class="info-value">Punjab, India</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Focus</span>
+              <span class="info-value">Software &amp; Data</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">GitHub</span>
+              <span class="info-value"><a href="https://github.com/suraj-cse7" target="_blank" class="info-link">suraj-cse7 ↗</a></span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Status</span>
+              <span class="info-value status-badge">Open to Work</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ─────────────────────────────────────── -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal-up">02 — Skills &amp; Technologies</div>
+      <h2 class="section-heading reveal-up delay-1">My Tech <span class="accent-text">Stack</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal-up delay-1">
+          <div class="skill-cat-header">
+            <span class="skill-icon">⌨</span>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">Java</span>
+            <span class="tag">C++</span>
+            <span class="tag">C</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-2">
+          <div class="skill-cat-header">
+            <span class="skill-icon">🌐</span>
+            <h3>Web Technologies</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Java Swing</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-3">
+          <div class="skill-cat-header">
+            <span class="skill-icon">📊</span>
+            <h3>Data &amp; Analytics</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-4">
+          <div class="skill-cat-header">
+            <span class="skill-icon">🛠</span>
+            <h3>Developer Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Eclipse</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-5">
+          <div class="skill-cat-header">
+            <span class="skill-icon">🤝</span>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag soft">Communication</span>
+            <span class="tag soft">Teamwork</span>
+            <span class="tag soft">Leadership</span>
+            <span class="tag soft">Problem Solving</span>
+            <span class="tag soft">Time Management</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ──────────────────────────────────── -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-label reveal-up">03 — Projects</div>
+      <h2 class="section-heading reveal-up delay-1">Things I've <span class="accent-text">Built</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up delay-1">
+          <div class="project-card-inner">
+            <div class="project-num">01</div>
+            <div class="project-top">
+              <span class="project-type">Data &amp; Analytics</span>
+              <div class="project-links">
+                <a href="https://github.com/suraj-cse7/Result_Anlysizer" target="_blank" title="GitHub" class="project-link">↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Student Score Analysis with Python</h3>
+            <p class="project-desc">Analyzed student performance data using statistical analysis and data visualization to identify patterns affecting academic scores. Explored relationships between attendance, study time, and subject performance to derive data-driven insights.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Matplotlib</span>
+              <span>Seaborn</span>
+              <span>Jupyter Notebook</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2">
+          <div class="project-card-inner">
+            <div class="project-num">02</div>
+            <div class="project-top">
+              <span class="project-type">AI Project</span>
+              <div class="project-links">
+                <a href="https://github.com/suraj-cse7/GamePlannerBot" target="_blank" title="GitHub" class="project-link">↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Tournament Genius – AI-powered Tournament Planner</h3>
+            <p class="project-desc">Developed an AI-powered tournament planning application that uses machine learning algorithms to optimize match scheduling and player assignments.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>Hugging Face (Mistral-7B-Instruct)</span>
+              <span>REST APIs</span>
+              <span>dotenv</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-3">
+          <div class="project-card-inner">
+            <div class="project-num">03</div>
+            <div class="project-top">
+              <span class="project-type">Unit Converter Application</span>
+              <div class="project-links">
+                <a href="https://github.com/suraj-cse7"target="_blank" title="GitHub" class="project-link">↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Unit Converter Application (Java GUI)</h3>
+            <p class="project-desc">Developed a desktop-based unit converter with an interactive GUI to perform real-time conversions across multiple measurement categories. Implemented dynamic unit selection and efficient event handling for a smooth user experience.</p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>Swing</span>
+              <span>AWT</span>
+              <span>OOP</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ────────────────────────────── -->
+  <section id="certifications" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal-up">04 — Certifications</div>
+      <h2 class="section-heading reveal-up delay-1">My <span class="accent-text">Credentials</span></h2>
+      <div class="cert-grid">
+
+        <div class="cert-card reveal-up delay-1">
+          <div class="cert-card-top">
+            <div class="cert-logo nptel">NPTEL</div>
+            <span class="cert-badge-pill">IIT Kharagpur</span>
+          </div>
+          <h3 class="cert-title">Cloud Computing</h3>
+          <p class="cert-desc">Completed the NPTEL certification course on Cloud Computing offered by IIT Kharagpur, covering cloud architecture, deployment models, and services.</p>
+          <a href="https://drive.google.com/drive/u/0/folders/1f2Nc18ncDobl26PrYPkibR6i3bBTxLVJ"
+             target="_blank" class="cert-link-btn">View Certificate ↗</a>
+        </div>
+
+        <div class="cert-card reveal-up delay-2">
+          <div class="cert-card-top">
+            <div class="cert-logo coursera">Deloitte</div>
+            <span class="cert-badge-pill">Deloitte/Forage</span>
+          </div>
+          <h3 class="cert-title">Data Analytics Job Simulation–Deloitte/Forage</h3>
+          <p class="cert-desc">Deloitte-backed Forage certification covering fundamentals of data analysis, data visualization, dashboard creation using Tableau, and deriving business insights from datasets.</p>
+          <a href="https://drive.google.com/drive/u/0/folders/1NKzJ3kFBx3KwcDtC3jHVMxYxXS8JYYiK"
+             target="_blank" class="cert-link-btn">View Certificate ↗</a>
+        </div>
+
+        <div class="cert-card reveal-up delay-3">
+          <div class="cert-card-top">
+            <div class="cert-logo fcc">fCC</div>
+            <span class="cert-badge-pill">freeCodeCamp</span>
+          </div>
+          <h3 class="cert-title">Responsive Web Design</h3>
+          <p class="cert-desc">Earned the freeCodeCamp Responsive Web Design certification, demonstrating proficiency in HTML, CSS, Flexbox, Grid, and accessibility principles.</p>
+          <a href="https://drive.google.com/drive/u/0/folders/1i5OjbLfas6fhkditggX4CXVj03fhbJj0"
+             target="_blank" class="cert-link-btn">View Certificate ↗</a>
+        </div>
+        <div class="cert-card reveal-up delay-4">
+          <div class="cert-card-top">
+            <div class="cert-logo fcc">GUI</div>
+            <span class="cert-badge-pill">Java Maestro</span>
+          </div>
+          <h3 class="cert-title">Java GUI Development</h3>
+          <p class="cert-desc">Java GUI Unit Converter Application covering desktop GUI development, event-driven programming, and object-oriented programming for real-time unit conversions.</p>
+          <a href="https://drive.google.com/drive/u/0/folders/1OZRlr_ahw5xp4hzo9CkZoZOIsprkMomY"
+             target="_blank" class="cert-link-btn">View Certificate ↗</a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-label reveal-up">05 — Contact</div>
+      <h2 class="section-heading reveal-up delay-1">Let's <span class="accent-text">Connect</span></h2>
+      <p class="contact-intro reveal-up delay-2">I'm open to internships, project collaborations, and full-time opportunities. Feel free to reach out — I'd love to hear from you.</p>
+      <div class="contact-grid">
+        <div class="contact-links reveal-up delay-2">
+          <a href="mailto:surajyadavdev.7@gmail.com" class="contact-item">
+            <span class="contact-icon">✉</span>
+            <div class="contact-detail">
+              <span class="contact-type">Email</span>
+              <span class="contact-val">surajyadavdev.7@gmail.com</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="tel:+916203122547" class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div class="contact-detail">
+              <span class="contact-type">Phone</span>
+              <span class="contact-val">+916203122547</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="https://github.com/suraj-cse7" target="_blank" class="contact-item">
+            <span class="contact-icon">⌥</span>
+            <div class="contact-detail">
+              <span class="contact-type">GitHub</span>
+              <span class="contact-val">github.com/suraj-cse7</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/suraj-kryadav7" target="_blank" class="contact-item">
+            <span class="contact-icon">in</span>
+            <div class="contact-detail">
+              <span class="contact-type">LinkedIn</span>
+              <span class="contact-val">linkedin.com/in/suraj-kryadav7</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+        </div>
+        <div class="contact-cta-box reveal-right delay-3">
+          <p class="cta-quote">"Code is not just instructions — it's a way of thinking."</p>
+          <a href="https://drive.google.com/file/d/1lUr1osV1xaJfe3NHWKCSYMfVtrEsBmEV/view?usp=sharing"
+             target="_blank" class="btn-primary btn-large">
+            ↗ View Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">SK<span class="dot">/</span></span>
+      <p class="footer-copy">© 2025 Suraj kumar yadav — Built with HTML, CSS &amp; JS</p>
+      <div class="footer-links">
+        <a href="https://github.com/suraj-cse7" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/suraj-kryadav7" target="_blank">LinkedIn</a>
+        <a href="mailto:surajyadavdev.7@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
