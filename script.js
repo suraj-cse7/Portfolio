@@ -182,16 +182,3 @@ function animateCounter(el, target, isInt = true) {
   };
   requestAnimationFrame(step);
 }
-
-const statsBar = document.querySelector('.hero-stat-bar');
-if (statsBar) {
-  new IntersectionObserver(entries => {
-    if (entries[0].isIntersecting) {
-      statsBar.querySelectorAll('.stat-num').forEach(el => {
-        const raw = el.textContent.trim();
-        const num = parseInt(raw, 10);
-        if (!isNaN(num)) animateCounter(el, num);
-      });
-    }
-  }, { threshold: 0.5 }).observe(statsBar);
-}
