@@ -3,7 +3,7 @@
 A modern, professional portfolio website showcasing my journey as a Computer Science Engineering student at Lovely Professional University.
 
 ## 🌐 Live Demo
-Visit my portfolio: [Portfolio](https://portfolio-suraj.vercel.app) (Update with your Vercel domain after deployment)
+Visit my portfolio: [Portfolio](https://portfolio-suraj07-kumar.vercel.app/) (Update with your Vercel domain after deployment)
 
 ## 📋 Features
 
@@ -172,9 +172,9 @@ This project is open source and available under the MIT License.
 
 ## 📧 Contact
 
-- Email: [your-email@example.com]
-- LinkedIn: [Your LinkedIn Profile]
-- GitHub: [Your GitHub Profile]
+- Email: [surajyadavdev.7@gmail.com]
+- LinkedIn: [https://www.linkedin.com/in/suraj-kryadav7/]
+- GitHub: [https://github.com/suraj-cse7]
 
 ---
 
